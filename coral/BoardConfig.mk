@@ -13,6 +13,12 @@ TARGET_SCREEN_DENSITY := 560
 # Recovery
 TARGET_RECOVERY_UI_MARGIN_HEIGHT := 165
 
+# Inline MindTheGapps (vendor/gapps) already occupies product space; skip the ~1.9 GB
+# empty reserve meant for sideloaded GApps so coral's dynamic partitions don't overflow.
+ifneq (,$(wildcard vendor/gapps))
+WITHOUT_RESERVED_SIZE := true
+endif
+
 # Includes
 include device/google/coral/BoardConfig-common.mk
 include vendor/google/coral/BoardConfigVendor.mk
