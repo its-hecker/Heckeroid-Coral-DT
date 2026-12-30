@@ -21,7 +21,7 @@ Device tree for the **Google Pixel 4 XL (`coral`)** (and shared `floral` platfor
 - Upstream LineageOS device configs, overlays, SELinux policies, audio/sensor configs, and `extract-files.py` are kept intact.
 
 > [!NOTE]
-> The HeckerOS/Heckeroid product target (`heckeroid_coral`) is defined in [`Heckeroid-OS`](https://github.com/its-hecker/Heckeroid-OS) at `rom/products/heckeroid_coral.mk` rather than in this tree.
+> The Heckeroid OS product target (`heckeroid_coral`) is defined in [`Heckeroid-OS`](https://github.com/its-hecker/Heckeroid-OS) at `rom/products/heckeroid_coral.mk` rather than in this tree.
 
 ---
 
